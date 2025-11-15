@@ -32,7 +32,7 @@ export default function FooterSection() {
             {/* Logo */}
             <div className="flex items-center gap-2">
               <Image src="/logo.svg" width={32} height={32} alt="Logo" />
-              <span className="text-white text-xl font-semibold font-['Lexend_Deca']">
+              <span className="text-white text-xl font-semibold font-lexend_Deca">
                 ProtoPage
               </span>
             </div>
@@ -91,7 +91,7 @@ export default function FooterSection() {
             />
 
             {/* Button */}
-            <button className="px-9 py-3.5 bg-blue-600 rounded-md text-white font-semibold font-['Raleway'] hover:bg-blue-700">
+            <button className="px-9 py-3.5 bg-blue-600 rounded-md text-white font-semibold font-raleway hover:bg-blue-700 transition">
               Subscribe
             </button>
           </div>
