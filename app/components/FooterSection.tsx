@@ -1,18 +1,17 @@
 "use client";
 import Image from "next/image";
-import backF from "@/public/backF.png";  // static import (auto width/height)
+import backF from "@/public/backF.png"; // static import (auto width/height)
 
 export default function FooterSection() {
   const socialIcons = [
     "/Icon.svg",
+    "/x_icon.svg",
     "/v_Icon.svg",
-    "/x_Icon.svg",
     "/i_Icon.svg",
   ];
 
   return (
     <footer className="w-full bg-slate-900 relative overflow-hidden flex flex-col justify-center items-center px-6 md:px-20 lg:px-72 py-10">
-
       {/* Background image (fixed) */}
       <Image
         src={backF}
@@ -22,13 +21,10 @@ export default function FooterSection() {
 
       {/* Container */}
       <div className="relative w-full max-w-[1180px] flex flex-col gap-24">
-
         {/* Top Section */}
         <div className="flex flex-col md:flex-row justify-between items-start gap-14">
-
           {/* --- Logo + About Column --- */}
           <div className="w-full md:w-1/3 flex flex-col gap-7">
-
             {/* Logo */}
             <div className="flex items-center gap-2">
               <Image src="/logo.svg" width={32} height={32} alt="Logo" />
@@ -39,8 +35,10 @@ export default function FooterSection() {
 
             {/* About */}
             <p className="text-white text-base font-normal font-['Raleway'] leading-6">
-              Build, customize, and launch apps<br />
-              effortlessly with our no-code platform—no<br />
+              Build, customize, and launch apps
+              <br />
+              effortlessly with our no-code platform—no
+              <br />
               coding skills required!
             </p>
 
