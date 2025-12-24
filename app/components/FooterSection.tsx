@@ -98,7 +98,7 @@ export default function FooterSection() {
         {/* Bottom Section */}
         <div className="w-full border-t border-zinc-700 pt-6 flex justify-center">
           <p className="text-white/60 text-base font-['Inter']">
-            © 2025 Proto page. All Rights Reserved.
+            © 2025 Ankit Yadav. All Rights Reserved.
           </p>
         </div>
       </div>
